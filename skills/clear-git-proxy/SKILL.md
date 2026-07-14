@@ -1,6 +1,7 @@
 ---
 name: clear-git-proxy
 description: Inspect and clear the user-level Git http.proxy and https.proxy settings on Windows. Use when the user explicitly asks to clear, remove, disable, or reset the global Git proxy, or when Git/GitHub reports that it cannot connect through a localhost proxy such as 127.0.0.1. Trigger for phrases such as “清除 Git 代理”, “关闭 Git 全局代理”, “修复 GitHub 127.0.0.1 代理错误”, or “取消 http.proxy/https.proxy”.
+license: MIT
 ---
 
 # Clear Git Proxy
